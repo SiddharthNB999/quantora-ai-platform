@@ -1,0 +1,1 @@
+"""QUANTORA AI backend package."""

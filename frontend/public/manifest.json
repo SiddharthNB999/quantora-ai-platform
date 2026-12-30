@@ -1,0 +1,11 @@
+{
+  "name": "QUANTORA AI",
+  "short_name": "QUANTORA",
+  "description": "Understand Markets. Analyse Evidence. Forecast Possibilities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E14",
+  "theme_color": "#0A0E14",
+  "orientation": "portrait-primary",
+  "icons": []
+}
